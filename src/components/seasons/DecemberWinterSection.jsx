@@ -8,6 +8,7 @@ import FloatingBalloons from '../interactive/FloatingBalloons';
 import FarewellCake from '../interactive/FarewellCake';
 import SantaGifts from '../interactive/SantaGifts';
 import FarewellTerminal from '../interactive/FarewellTerminal';
+import AutographBoard from '../interactive/AutographBoard';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -122,6 +123,11 @@ export default function DecemberWinterSection({ isActive, onReplayTop }) {
         {/* Interactive Cursor-Knife Cake */}
         <div className="dec-reveal" style={{ width: '100%' }}>
           <FarewellCake />
+        </div>
+
+        {/* Classroom Autograph Board */}
+        <div className="dec-reveal" style={{ width: '100%' }}>
+          <AutographBoard />
         </div>
 
         <div className="farewell-actions dec-reveal">
