@@ -60,7 +60,7 @@ export default function SeptemberSpringSection({ isActive }) {
       <div className="container season-content-container">
         <div className="season-pill pill-spring sep-reveal">
           <Flower2 size={14} />
-          <span className="font-mono">CHAPTER 02 · SEPTEMBER 2026 · SPRING</span>
+          <span>September 2026 — When everything started to bloom</span>
         </div>
 
         <h2 className="season-headline display-title sep-reveal">

@@ -1,4 +1,4 @@
-import { ArrowDown, CloudRain } from 'lucide-react';
+import { ArrowDown } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
@@ -11,7 +11,6 @@ export default function AugustMonsoonSection({ isActive, onScrollNext }) {
     const ctx = gsap.context(() => {
       const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
       tl.from('.aug-meta', { y: -14, opacity: 0, duration: 0.7, stagger: 0.08 })
-        .from('.aug-pill', { y: 16, opacity: 0, duration: 0.65 }, '-=0.3')
         .from('.aug-line-inner', { yPercent: 115, opacity: 0, duration: 1, stagger: 0.14, ease: 'power4.out' }, '-=0.35')
         .from('.aug-sub', { y: 20, opacity: 0, duration: 0.8 }, '-=0.45')
         .from('.aug-cue', { y: 14, opacity: 0, duration: 0.6 }, '-=0.35');
@@ -40,11 +39,6 @@ export default function AugustMonsoonSection({ isActive, onScrollNext }) {
         </header>
 
         <div className="season-center-content">
-          <div className="season-pill pill-monsoon aug-pill">
-            <CloudRain size={14} />
-            <span className="font-mono">CHAPTER 01 · AUGUST 2026 · MONSOON</span>
-          </div>
-
           <h1 className="season-headline display-title">
             <span className="hero-line-mask">
               <span className="hero-line-inner aug-line-inner">Every beautiful journey</span>

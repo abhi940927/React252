@@ -67,7 +67,7 @@ export default function DecemberWinterSection({ isActive, onReplayTop }) {
       <div className="container winter-container">
         <div className="season-pill pill-winter dec-reveal">
           <Snowflake size={14} />
-          <span className="font-mono">CHAPTER 05 · DECEMBER 09, 2026 · WINTER FAREWELL</span>
+          <span>December 09, 2026 — Our last class together</span>
         </div>
 
         <p className="winter-kicker font-mono dec-reveal">

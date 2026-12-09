@@ -60,7 +60,7 @@ export default function OctoberAutumnSection({ isActive }) {
       <div className="container season-content-container">
         <div className="season-pill pill-autumn oct-reveal">
           <Leaf size={14} />
-          <span className="font-mono">CHAPTER 03 · OCTOBER 2026 · AUTUMN</span>
+          <span>October 2026 — Through the bugs and breakthroughs</span>
         </div>
 
         <h2 className="season-headline display-title oct-reveal">

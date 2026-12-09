@@ -52,7 +52,7 @@ export default function NovemberGoldenSection({ isActive }) {
       <div className="container season-content-container">
         <div className="season-pill pill-golden nov-reveal">
           <Sun size={14} />
-          <span className="font-mono">CHAPTER 04 · NOVEMBER 2026 · GOLDEN SUNSET</span>
+          <span>November 2026 — Golden evenings &amp; quiet gratitude</span>
         </div>
 
         <h2 className="season-headline display-title nov-reveal">
